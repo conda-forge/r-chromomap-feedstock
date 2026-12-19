@@ -3,7 +3,7 @@
 
 package:
   name: r-chromomap
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 83d0641f3e962e1ddc2ee03e59feea15b3e5309cd1ab6343407535695a81c780
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
